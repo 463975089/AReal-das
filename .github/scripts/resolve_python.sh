@@ -1,8 +1,6 @@
 #!/usr/bin/env bash
 # Copyright (c) 2026 Hygon Information Technology Co., Ltd.
 # SPDX-License-Identifier: Apache-2.0
-# The absolute path is exported through GITHUB_ENV because the actions runner
-# rewrites PATH and may drop non-standard interpreter directories from the image.
 set -euo pipefail
 
 # Load the DTK environment first, then activate the shared virtualenv so its
